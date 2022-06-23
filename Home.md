@@ -17,7 +17,7 @@
 
 ## Online Access
 
-🟢 <a href="https://omiclearn.com" target="_blank">OmicLearn.com </a>
+🟢 <a href="https://mannlabs-omiclearn-omiclearnomic-learn-edva17.streamlitapp.com/" target="_blank">Streamlit share </a>
 
 ---
 
