@@ -40,7 +40,7 @@ _**Figure 3:** Missing value warning_
 
 ### Sample Datasets
 
-OmicLearn has several sample [datasets](https://github.com/OmicEra/OmicLearn/tree/master/data) included that can be used for exploring the analysis, which can be selected from the dropdown menu.
+OmicLearn has several sample [datasets](https://github.com/MannLabs/OmicLearn/tree/master/data) included that can be used for exploring the analysis, which can be selected from the dropdown menu.
 
 Here is the list of sample datasets available:
 
@@ -60,7 +60,7 @@ Here is the list of sample datasets available:
 
 ## Sidebar: Selecting Parameters
 
-OmicLearn has a large variety of options to choose from which are detailed in the [methods wiki](https://github.com/OmicEra/OmicLearn/wiki/METHODS).  The parameters can be selected in the sidebar.
+OmicLearn has a large variety of options to choose from which are detailed in the [methods wiki](https://github.com/MannLabs/OmicLearn/wiki/METHODS).  The parameters can be selected in the sidebar.
 
 Moreover, after changing the parameters, you are asked to re-run the analysis. Each analysis result will be stored in the [`Session History` section](#checking-the-session-history).
 

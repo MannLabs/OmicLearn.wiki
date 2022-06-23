@@ -11,7 +11,7 @@ This is an online version hosted by streamlit using free cloud resources, which 
 You can use the one-click installer to install OmicLearn as an application locally.
 Click on one of the links below to download the latest release for:
 
-[**Windows**](https://github.com/OmicEra/OmicLearn/releases/latest/download/omiclearn_gui_installer_windows.exe), [**macOS**](https://github.com/OmicEra/OmicLearn/releases/latest/download/omiclearn_gui_installer_macos.pkg), [**Linux**](https://github.com/OmicEra/OmicLearn/releases/latest/download/omiclearn_gui_installer_linux.deb)
+[**Windows**](https://github.com/MannLabs/OmicLearn/releases/latest/download/omiclearn_gui_installer_windows.exe), [**macOS**](https://github.com/MannLabs/OmicLearn/releases/latest/download/omiclearn_gui_installer_macos.pkg), [**Linux**](https://github.com/MannLabs/OmicLearn/releases/latest/download/omiclearn_gui_installer_linux.deb)
 
 Installation notes: On Windows, the installer might ask for administrator privileges. On Mac, the installer might be untrusted, to install right click on the installer and select Open.
 
@@ -19,7 +19,7 @@ Installation notes: On Windows, the installer might ask for administrator privil
 
 - It is strongly recommended to install OmicLearn in its own environment using [Anaconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html).
 
-  1. Redirect to the folder of choice and clone the repository: `git clone https://github.com/OmicEra/OmicLearn`
+  1. Redirect to the folder of choice and clone the repository: `git clone https://github.com/MannLabs/OmicLearn`
   2. Create a new environment for OmicLearn: `conda create --name omic_learn python=3.9`
   3. Activate the environment with  `conda activate omic_learn`
   4. Install OmicLearn with `cd OmicLearn & pip install .`
