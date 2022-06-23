@@ -22,7 +22,7 @@ Installation notes: On Windows, the installer might ask for administrator privil
   1. Redirect to the folder of choice and clone the repository: `git clone https://github.com/OmicEra/OmicLearn`
   2. Create a new environment for OmicLearn: `conda create --name omic_learn python=3.9`
   3. Activate the environment with  `conda activate omic_learn`
-  4. Install OmicLearn with `pip install .`
+  4. Install OmicLearn with `cd OmicLearn & pip install .`
 
 - After a successful installation, type the following command to run OmicLearn:
 
